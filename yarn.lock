@@ -4200,10 +4200,10 @@ ansi-styles@^5.0.0:
   resolved "https://registry.yarnpkg.com/ansi-styles/-/ansi-styles-5.2.0.tgz#07449690ad45777d1924ac2abb2fc8895dba836b"
   integrity sha512-Cxwpt2SfTzTtXcfOlzGEee8O+c+MmUgGrNiBcXnuWxuFJHe6a5Hz7qwhwe5OgaSYI0IJvkLqWX1ASG+cJOkEiA==
 
-antd@^6.7.4:
-  version "6.7.4"
-  resolved "https://registry.yarnpkg.com/antd/-/antd-6.7.4.tgz#fbd6769dbdcee1ddd7366fb192da874847f21946"
-  integrity sha512-M0NVtaZBAweChBV8425omB+2paBnLHE0n/T8ONzVUKEtdz1EZHnWRV2WCH1tIv1GbR6GSOt6xt/cFrG7kJA6MA==
+antd@^6.7.5:
+  version "6.7.5"
+  resolved "https://registry.yarnpkg.com/antd/-/antd-6.7.5.tgz#cf04f5a6ad3f225955ee455173d54c4146d5799d"
+  integrity sha512-UFsxUWkFANbD6dQfk5ym4DQqR7v87i0MqhwVhnu/fX8n+6r0vCYYP33tzyuRf8/pxlBdZ00YzzmNr0Q8KWglwg==
   dependencies:
     "@ant-design/colors" "^8.0.1"
     "@ant-design/cssinjs" "~2.1.2"
